@@ -1,5 +1,5 @@
 # Quick Rythm Guide 
-[More Information](https://rythmbot.co/features)
+[Official Feature Page](https://rythmbot.co/features)
 
 Usage: !<command>
 
